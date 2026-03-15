@@ -1,0 +1,27 @@
+# --- Data Files ---
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+
+# --- Jupyter Notebook Checkpoints ---
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# --- Python Environment & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.pytest_cache/
+
+# --- OS Generated Files ---
+.DS_Store
+.DS_Store?
+._*
+.Trash-*
+ehthumbs.db
+Thumbs.db
