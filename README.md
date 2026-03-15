@@ -77,7 +77,7 @@ Below is the breakdown for a single high-risk patient. Despite severe clinical m
 2. Download the raw DE-SynPUF CSV files and place them in the `data/raw/` directory.
 3. Run the notebooks in sequential order (01 -> 02 -> 03) to build the database, extract the feature matrix, and train the model.
 
-## 💻 Tech Stack
+## Tech Stack
 * **Language:** Python 3.10+
 * **Data Processing:** Pandas, PyArrow, SQLite3
 * **Machine Learning:** XGBoost, Scikit-Learn, Category Encoders
