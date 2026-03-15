@@ -29,6 +29,7 @@ Administrative claims data is complex and hierarchical. A custom ETL pipeline wa
 ├── outputs/plots/                    # SHAP and evaluation visualizations
 ├── requirements.txt                  # Environment dependencies
 └── .gitignore
+```
 
 ## Feature Engineering
 The feature matrix was constructed to capture both clinical severity and social determinants of health:
