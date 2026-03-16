@@ -74,7 +74,7 @@ Below is the breakdown for a single high-risk patient. Despite severe clinical m
    ```bash
    pip install -r requirements.txt
    ```
-2. Download the raw DE-SynPUF CSV files and place them in the `data/raw/` directory.
+2. Download the raw [Sample 1 DE-SynPUF CSV files](https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf/de10-sample-1) and place them in the `data/raw/` directory.
 3. Run the notebooks in sequential order (01 -> 02 -> 03) to build the database, extract the feature matrix, and train the model.
 
 ## Tech Stack
